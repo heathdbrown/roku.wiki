@@ -2,3 +2,4 @@
 - [Roku Remote Debugger](https://github.com/rokudev/remote-debugger/tree/master)
 - [SSDP Python Library](https://github.com/codingjoe/ssdp/)
 - [DIAL Protocol](http://www.dial-multiscreen.org/dial-protocol-specification)
+- [Roku Modesl](https://gist.github.com/triwav/ca8ce871f08b338fc19e0fe2e5e16b94)
